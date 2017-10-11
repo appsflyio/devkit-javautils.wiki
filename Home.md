@@ -18,7 +18,7 @@ To start posting messages securely we need the following:
   **NOTE:** You will have to generate a checkSum from the parameters, headers with the secret key provided by appsfly.io.
 
 # Integration options  
-### 1. Package
+### Option 1: Package
 The SDK can be included to handle the encryption and decryption along with checkSum generation and verification.
 You can use it to avoid boiler plate code. If not, you can use the api endpoint.
 
@@ -47,7 +47,7 @@ travelProvider.exec("doBooking",  new JSONObject() {{
 });
 ```
 
-### 2. API Endpoint ( "/executor/exec" )
+### Option 2: API Endpoint ( "/executor/exec" )
 
 appsfly.io exposes a single API endpoint to access Microservices directly. Headers are used for authentication and sessions will be managed accordingly.
 
